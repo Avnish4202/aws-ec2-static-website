@@ -1,0 +1,20 @@
+# Update Ubuntu
+sudo apt update
+
+# Install Apache
+sudo apt install apache2 -y
+
+# Enable Apache
+sudo systemctl enable apache2
+
+# Check Apache status
+sudo systemctl status apache2
+
+# Go to web root
+cd /var/www/html
+
+# Remove default page
+sudo rm index.html
+
+# Create new page
+sudo nano index.html

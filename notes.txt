@@ -1,0 +1,30 @@
+AWS EC2 Static Website Deployment - Notes
+
+Project:
+Deployed a static website on AWS EC2 using Ubuntu and Apache Web Server.
+
+AWS Services Used:
+- EC2
+- IAM
+- Security Groups
+
+Steps Completed:
+1. Created EC2 Ubuntu instance.
+2. Connected using SSH.
+3. Installed Apache Web Server.
+4. Deployed index.html website.
+5. Made website live using EC2 Public IP.
+
+Linux Commands Practiced:
+- cd
+- ls
+- pwd
+- nano
+- sudo
+- systemctl
+
+Learning:
+- AWS EC2 management
+- Linux basics
+- SSH connection
+- Web server deployment
